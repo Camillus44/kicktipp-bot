@@ -1954,6 +1954,87 @@
         0
       ],
       "datum": "2026-12-20T18:30:00Z"
+    },
+    {
+      "home": "FC Bayern München",
+      "away": "SV Werder Bremen",
+      "tipp": [
+        3,
+        0
+      ],
+      "datum": "2026-12-18T19:30:00Z"
+    },
+    {
+      "home": "Bayer 04 Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "tipp": [
+        2,
+        1
+      ],
+      "datum": "2026-12-19T14:30:00Z"
+    },
+    {
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
+      "tipp": [
+        2,
+        1
+      ],
+      "datum": "2026-12-19T14:30:00Z"
+    },
+    {
+      "home": "1. FSV Mainz 05",
+      "away": "1. FC Köln",
+      "tipp": [
+        2,
+        1
+      ],
+      "datum": "2026-12-19T14:30:00Z"
+    },
+    {
+      "home": "SV 07 Elversberg",
+      "away": "Hamburger SV",
+      "tipp": [
+        2,
+        1
+      ],
+      "datum": "2026-12-19T14:30:00Z"
+    },
+    {
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "tipp": [
+        2,
+        1
+      ],
+      "datum": "2026-12-19T17:30:00Z"
+    },
+    {
+      "home": "SC Freiburg",
+      "away": "VfB Stuttgart",
+      "tipp": [
+        2,
+        1
+      ],
+      "datum": "2026-12-20T14:30:00Z"
+    },
+    {
+      "home": "1. FC Union Berlin",
+      "away": "TSG Hoffenheim",
+      "tipp": [
+        1,
+        2
+      ],
+      "datum": "2026-12-20T16:30:00Z"
+    },
+    {
+      "home": "FC Schalke 04",
+      "away": "Borussia Mönchengladbach",
+      "tipp": [
+        1,
+        0
+      ],
+      "datum": "2026-12-20T18:30:00Z"
     }
   ]
 }
