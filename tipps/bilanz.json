@@ -2188,6 +2188,87 @@
         2
       ],
       "datum": "2027-01-10T16:30:00Z"
+    },
+    {
+      "home": "Borussia Dortmund",
+      "away": "1. FSV Mainz 05",
+      "tipp": [
+        2,
+        0
+      ],
+      "datum": "2027-01-08T19:30:00Z"
+    },
+    {
+      "home": "VfB Stuttgart",
+      "away": "FC Augsburg",
+      "tipp": [
+        2,
+        1
+      ],
+      "datum": "2027-01-09T14:30:00Z"
+    },
+    {
+      "home": "TSG Hoffenheim",
+      "away": "SV 07 Elversberg",
+      "tipp": [
+        2,
+        1
+      ],
+      "datum": "2027-01-09T14:30:00Z"
+    },
+    {
+      "home": "Eintracht Frankfurt",
+      "away": "FC Schalke 04",
+      "tipp": [
+        1,
+        0
+      ],
+      "datum": "2027-01-09T14:30:00Z"
+    },
+    {
+      "home": "1. FC Köln",
+      "away": "SC Freiburg",
+      "tipp": [
+        1,
+        2
+      ],
+      "datum": "2027-01-09T14:30:00Z"
+    },
+    {
+      "home": "SC Paderborn 07",
+      "away": "RB Leipzig",
+      "tipp": [
+        1,
+        2
+      ],
+      "datum": "2027-01-09T14:30:00Z"
+    },
+    {
+      "home": "Borussia Mönchengladbach",
+      "away": "FC Bayern München",
+      "tipp": [
+        1,
+        3
+      ],
+      "datum": "2027-01-09T17:30:00Z"
+    },
+    {
+      "home": "SV Werder Bremen",
+      "away": "1. FC Union Berlin",
+      "tipp": [
+        1,
+        0
+      ],
+      "datum": "2027-01-10T14:30:00Z"
+    },
+    {
+      "home": "Hamburger SV",
+      "away": "Bayer 04 Leverkusen",
+      "tipp": [
+        1,
+        2
+      ],
+      "datum": "2027-01-10T16:30:00Z"
     }
   ]
 }
